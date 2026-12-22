@@ -1,0 +1,16 @@
+# CBP 2014 (4th CBP), held with ISCA 2014
+# source: https://jilp.org/cbp2014/program.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Moinuddin K. Qureshi {Moinuddin K. Qureshi Dblpgaxgjde} [organizer]; Alaa R. Alameldeen {Alaa R. Alameldeen Dblphhxfaih} [organizer]; Aamer Jaleel {Aamer Jaleel Dblpjjxgjae} [organizer]; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj} [organizer]
+@session Programme | 
+Bias-Free Neural Predictor | Dibakar Gope {Dibakar Gope Dblpbcdxcgeg}; Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}
+Strided Sampling Hashed Perceptron Predictor | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Wormhole Branch Prediction using Multi-dimensional Histories | Jorge Albericio {Jorge Albericio Dblpaaxbaigb}; Joshua San Miguel {Joshua San Miguel Dblpbfhxchhe}; Natalie D. Enright Jerger {Natalie D. Enright Jerger Dblpgbxfeic}; Andreas Moshovos {Andreas Moshovos Dblpmxandreasmoshovos}
+Temporal Stream Branch Predictor | Yongming Shen {Yongming Shen Dblpbfgxgehg}; Michael Ferdman {Michael Ferdman Dblpegxedhh}
+H-Pattern: A Hybrid Pattern Based Dynamic Branch Predictor with Performance Based Adaptation | Samir Otiv {Samir Otiv Dblpcccxaeff}; Kaushik Garikipati; Milan Patnaik {Milan Patnaik Dblpbddxfiia}; V. Kamakoti {V. Kamakoti Dblpcfxdddg}
+T-BAG: Bootstrap Aggregating the TAGE predictor | Ibrahim Burak Karsli {Ibrahim Burak Karsli Dblpbfgxcjib}; Resit Sendag {Resit Sendag Dblpifxdgej}
+Global-Local Combined Branch History: The Alternative Way to Improve TAGE Branch Predictor | Yasuo Ishii {Yasuo Ishii Dblphixhagc}
+TAGE-SC-L branch predictors | André Seznec {André Seznec Dblpaixgaee}
+Five poTAGEs and a COLT for an Unrealistic Predictor | Pierre Michaud {Pierre Michaud Dblpiexcccf}
+Pushing the Branch Predictability Limits with the Multi-poTAGE+SC Predictor | Pierre Michaud {Pierre Michaud Dblpiexcccf}; André Seznec {André Seznec Dblpaixgaee}

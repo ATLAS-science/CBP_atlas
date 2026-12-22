@@ -1,0 +1,12 @@
+# CBP 2006 (2nd CBP), held with MICRO 2006
+# source: http://www.microarch.org/micro39/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb} [organizer]
+@session Programme | 
+A 256 Kbits L-TAGE Branch Predictor | André Seznec {André Seznec Dblpaixgaee}
+Path Traced Perceptron Branch Predictor Using Local History for Weight Selection | Yasuyuki Ninomiya {Yasuyuki Ninomiya Dblpbcaxgigg}; Kôki Abe
+Fused Two-Level Branch Prediction with Ahead Calculation | Yasuo Ishii {Yasuo Ishii Dblphixhagc}
+PMPM: Prediction by combining Multiple Partial Matches | Hongliang Gao {Hongliang Gao Dblpbbxgbfi}; Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}
+Looking for Limits in Branch Prediction with the GTL Predictor | André Seznec {André Seznec Dblpaixgaee}
+Neuro-PPM Branch Prediction | Ram Srinivasan {Ram Srinivasan Dblpabxeebi}; Eitan Frachtenberg {Eitan Frachtenberg Dblpjaxjdj}; Scott Pakin {Scott Pakin Dblpabxdjh}; Olaf M. Lubeck {Olaf M. Lubeck Dblpehxeeda}; Jeanine E. Cook {Jeanine E. Cook Dblpebxeeda}

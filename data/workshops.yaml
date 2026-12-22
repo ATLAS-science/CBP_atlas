@@ -1,0 +1,20 @@
+# All CBP workshops. host = the bigger conference it was held together with: micro = MICRO (IEEE/ACM International Symposium on Microarchitecture), isca = ISCA (International Symposium on Computer Architecture).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (no field: it met on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2004, dates: "December 4-8, 2004", place: "Portland, OR, USA", web: "https://jilp.org/cbp/Agenda-and-Results.htm", program: "cbp2004.txt", checked: true, host: micro}   # 1st CBP
+- {n: 2, year: 2006, dates: "December 9, 2006", place: "Orlando, FL, USA", web: "http://www.microarch.org/micro39/", program: "cbp2006.txt", checked: true, host: micro}   # 2nd CBP
+- {n: 3, year: 2011, dates: "June 4, 2011", place: "San Jose, CA, USA", web: "https://jilp.org/jwac-2/program/JWAC-2-program.htm", program: "cbp2011.txt", checked: true, host: isca}   # 3rd CBP
+- {n: 4, year: 2014, dates: "June 15, 2014", place: "Minneapolis, MN, USA", web: "https://jilp.org/cbp2014/program.html", program: "cbp2014.txt", checked: true, host: isca}   # 4th CBP
+- {n: 5, year: 2016, dates: "June 18, 2016", place: "Seoul, South Korea", web: "http://www.jilp.org/cbp2016/program.html", program: "cbp2016.txt", checked: true, host: isca}   # 5th CBP
+- {n: 6, year: 2025, dates: "June 21, 2025", place: "Tokyo, Japan", web: "https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/", program: "cbp2025.txt", checked: true, host: isca}   # 6th CBP

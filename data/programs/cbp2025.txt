@@ -1,0 +1,15 @@
+# CBP 2025 (6th CBP), held with ISCA 2025
+# source: https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Rami Sheikh {Rami Sheikh Dblpjjxjgea} [organizer]; Saransh Jain {Saransh Jain Dblpbixhici} [organizer]
+@session Programme | 
+TAGE-SC for CBP2025 | André Seznec {André Seznec Dblpaixgaee}
+A Deep Dive Into TAGE-SC-L | Alberto Ros {Alberto Ros Dblpicxdffg}
+RUNLTS: Register-value-aware predictor Utilizing Nested Large TableS | Toru Koizumi {Toru Koizumi Dblpbjgxbjdeyb}; Toshiki Maekawa {Toshiki Maekawa Dblpeeexchbc}; Masanari Mizuno {Masanari Mizuno Dblpeeexcdec}; Maru Kuroki {Maru Kuroki Dblpeeexcgfb}; Tomoaki Tsumura {Tomoaki Tsumura Dblpgexcjbi}; Ryota Shioya {Ryota Shioya Dblpjgxeaeb}
+LVCP: A Load Value Correlated Predictor for TAGE-SC-L | Yang Man {Yang Man Dblpdgixhhec}; Lingrui Gou {Lingrui Gou Dblpddcxbgae}; Yuhang Liu; Mingyu Chen {Mingyu Chen Dblpgcxfffi}; Yungang Bao {Yungang Bao Dblpaixgjdh}
+PIP: An Ensemble of Programming-Idiom Predictors | Karl H. Mose {Karl H. Mose Dblpeacxdfjj}; Alexandra W. Chadwick {Alexandra W. Chadwick Dblpdhaxciig}; Marton Erdos {Marton Erdos Dblpcdixffda}; Jiayi Nie {Jiayi Nie Dblpdcjxfbda}; Rika Antonova {Rika Antonova Dblpbhjxffad}; Timothy M. Jones {Timothy M. Jones Dblpgcxbbdb}; Robert D. Mullins {Robert D. Mullins Dblpdbxhij}
+TAGE-SC-L with a Code Structure Correlator | Chester Cai; Aniket Deshmukh {Aniket Deshmukh Dblpdhfxbhhgyc}; Evan Lai {Evan Lai Dblpdbexhjad}; Ali Mansoorshahi {Ali Mansoorshahi Dblpdhcxcdge}; Mircea Tatulescu; Isaac Nudelman; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}
+Multiperspective Perceptron Predictor | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Taming Wild Branches: Overcoming Hard-to-Predict Branches using the Bullseye Predictor | Emet Behrendt {Emet Behrendt Dblpeajxjgca}; Shing Wai Pun {Shing Wai Pun Dblpeajxjfcf}; Prashant J. Nair {Prashant J. Nair Dblpbfjxaahd}
+Branch Prediction via Load Value Prediction: A Case of BALL (Branch-ALU-Load-Load) Predictor | Jun Fan
