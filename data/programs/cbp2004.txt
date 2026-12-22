@@ -1,0 +1,14 @@
+# CBP 2004 (1st CBP), held with MICRO 2004
+# source: https://jilp.org/cbp/Agenda-and-Results.htm (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jared Stark {Jared Stark Dblpaixbgbc} [organizer]; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj} [organizer]
+@session Programme | 
+@talk Perceptrons for Dummies | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Idealized Piecewise Linear Branch Prediction | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+A PPM-like, Tag-based Predictor | Pierre Michaud {Pierre Michaud Dblpiexcccf}
+Adaptive Information Processing: An Effective Way to Improve Perceptron Predictors | Hongliang Gao {Hongliang Gao Dblpbbxgbfi}; Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}
+A 2bcgskew Predictor Fused by a Redundant History Skewed Perceptron Predictor | Veerle Desmet {Veerle Desmet Dblpdcxdjab}; Hans Vandierendonck {Hans Vandierendonck Dblpdexbdfa}; Koen De Bosschere {Koen De Bosschere Dblpbxkoenraaddebosschere}
+The O-GEHL Branch Predictor | André Seznec {André Seznec Dblpaixgaee}
+The Frankenpredictor | Gabriel H. Loh {Gabriel H. Loh Dblpadxchic}
+@talk Branch Prediction Caveats and Second-Order Effects | Philip G. Emma {Philip G. Emma Dblpdjxbgdh}

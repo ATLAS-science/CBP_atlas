@@ -1,0 +1,22 @@
+# Settings of the CBP atlas. Read by tools/build_atlas.py.
+id: cbp
+short: "CBP"
+name: "Championship Branch Prediction"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/CBP_atlas
+site: https://atlas-science.github.io/CBP_atlas/
+intro: >-
+  Every circle is a person who took part in CBP, the Championship Branch Prediction:
+  a contest and workshop on branch prediction: guessing which way a program goes at every fork.
+  The first two contests met with MICRO in 2004 and 2006, the later ones with ISCA.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the programme comes from the pages of the workshop (https://jilp.org/cbp/Agenda-and-Results.htm, http://www.microarch.org/micro39/, https://jilp.org/jwac-2/program/JWAC-2-program.htm, https://jilp.org/cbp2014/program.html, http://www.jilp.org/cbp2016/program.html, https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Every known workshop is here.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

@@ -1,0 +1,67 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,session,Organizers,,,,cbp2004.txt
+1,2004,talk,Organizing committee,Jared Stark (organizer); Chris Wilkerson (organizer),Organizers,,cbp2004.txt
+1,2004,session,Programme,,,,cbp2004.txt
+1,2004,talk,Perceptrons for Dummies,Daniel A. Jiménez,Programme,,cbp2004.txt
+1,2004,paper,Idealized Piecewise Linear Branch Prediction,Daniel A. Jiménez,Programme,,cbp2004.txt
+1,2004,paper,"A PPM-like, Tag-based Predictor",Pierre Michaud,Programme,,cbp2004.txt
+1,2004,paper,Adaptive Information Processing: An Effective Way to Improve Perceptron Predictors,Hongliang Gao; Huiyang Zhou,Programme,,cbp2004.txt
+1,2004,paper,A 2bcgskew Predictor Fused by a Redundant History Skewed Perceptron Predictor,Veerle Desmet; Hans Vandierendonck; Koen De Bosschere,Programme,,cbp2004.txt
+1,2004,paper,The O-GEHL Branch Predictor,André Seznec,Programme,,cbp2004.txt
+1,2004,paper,The Frankenpredictor,Gabriel H. Loh,Programme,,cbp2004.txt
+1,2004,talk,Branch Prediction Caveats and Second-Order Effects,Philip G. Emma,Programme,,cbp2004.txt
+2,2006,session,Organizers,,,,cbp2006.txt
+2,2006,talk,Organizing committee,Daniel A. Jiménez (organizer),Organizers,,cbp2006.txt
+2,2006,session,Programme,,,,cbp2006.txt
+2,2006,paper,A 256 Kbits L-TAGE Branch Predictor,André Seznec,Programme,,cbp2006.txt
+2,2006,paper,Path Traced Perceptron Branch Predictor Using Local History for Weight Selection,Yasuyuki Ninomiya; Kôki Abe,Programme,,cbp2006.txt
+2,2006,paper,Fused Two-Level Branch Prediction with Ahead Calculation,Yasuo Ishii,Programme,,cbp2006.txt
+2,2006,paper,PMPM: Prediction by combining Multiple Partial Matches,Hongliang Gao; Huiyang Zhou,Programme,,cbp2006.txt
+2,2006,paper,Looking for Limits in Branch Prediction with the GTL Predictor,André Seznec,Programme,,cbp2006.txt
+2,2006,paper,Neuro-PPM Branch Prediction,Ram Srinivasan; Eitan Frachtenberg; Scott Pakin; Olaf M. Lubeck; Jeanine E. Cook,Programme,,cbp2006.txt
+3,2011,session,Organizers,,,,cbp2011.txt
+3,2011,talk,Organizing committee,Alaa R. Alameldeen (organizer); Hongliang Gao (organizer); Chris Wilkerson (organizer); Trevor N. Mudge (organizer),Organizers,,cbp2011.txt
+3,2011,session,Programme,,,,cbp2011.txt
+3,2011,paper,Perceptron Branch Prediction with Separated Taken/Not-Taken Weight Tables,G. Shi; Mikko H. Lipasti,Programme,,cbp2011.txt
+3,2011,paper,OH-SNAP: Optimized Hybrid Scaled Neural Analog Predictor,Daniel A. Jiménez,Programme,,cbp2011.txt
+3,2011,paper,A 64 Kbytes ISL-TAGE branch predictor,André Seznec,Programme,,cbp2011.txt
+3,2011,paper,Penalty-Sensitive L-TAGE Predictor,Yue Hu; David M. Koppelman; Lu Peng,Programme,,cbp2011.txt
+3,2011,paper,Revisiting Local History for Improving Fused Two-Level Branch Predictor,Yasuo Ishii; Keisuke Kuroyanagi; Takeo Sawada; Mary Inaba; Kei Hiraki,Programme,,cbp2011.txt
+3,2011,paper,Exploring Correlation for Indirect Branch Prediction,N. Bhansali; C. Panirwala; Huiyang Zhou,Programme,,cbp2011.txt
+3,2011,paper,A 64-Kbytes ITTAGE indirect branch predictor,André Seznec,Programme,,cbp2011.txt
+3,2011,paper,Bimode Cascading: Adaptive Rehashing for ITTAGE Indirect Branch Predictor,Yasuo Ishii; Takeo Sawada; Keisuke Kuroyanagi; Mary Inaba; Kei Hiraki,Programme,,cbp2011.txt
+3,2011,paper,SNIP: Scaled Neural Indirect Predictor,Daniel A. Jiménez,Programme,,cbp2011.txt
+4,2014,session,Organizers,,,,cbp2014.txt
+4,2014,talk,Organizing committee,Moinuddin K. Qureshi (organizer); Alaa R. Alameldeen (organizer); Aamer Jaleel (organizer); Chris Wilkerson (organizer),Organizers,,cbp2014.txt
+4,2014,session,Programme,,,,cbp2014.txt
+4,2014,paper,Bias-Free Neural Predictor,Dibakar Gope; Mikko H. Lipasti,Programme,,cbp2014.txt
+4,2014,paper,Strided Sampling Hashed Perceptron Predictor,Daniel A. Jiménez,Programme,,cbp2014.txt
+4,2014,paper,Wormhole Branch Prediction using Multi-dimensional Histories,Jorge Albericio; Joshua San Miguel; Natalie D. Enright Jerger; Andreas Moshovos,Programme,,cbp2014.txt
+4,2014,paper,Temporal Stream Branch Predictor,Yongming Shen; Michael Ferdman,Programme,,cbp2014.txt
+4,2014,paper,H-Pattern: A Hybrid Pattern Based Dynamic Branch Predictor with Performance Based Adaptation,Samir Otiv; Kaushik Garikipati; Milan Patnaik; V. Kamakoti,Programme,,cbp2014.txt
+4,2014,paper,T-BAG: Bootstrap Aggregating the TAGE predictor,Ibrahim Burak Karsli; Resit Sendag,Programme,,cbp2014.txt
+4,2014,paper,Global-Local Combined Branch History: The Alternative Way to Improve TAGE Branch Predictor,Yasuo Ishii,Programme,,cbp2014.txt
+4,2014,paper,TAGE-SC-L branch predictors,André Seznec,Programme,,cbp2014.txt
+4,2014,paper,Five poTAGEs and a COLT for an Unrealistic Predictor,Pierre Michaud,Programme,,cbp2014.txt
+4,2014,paper,Pushing the Branch Predictability Limits with the Multi-poTAGE+SC Predictor,Pierre Michaud; André Seznec,Programme,,cbp2014.txt
+5,2016,session,Organizers,,,,cbp2016.txt
+5,2016,talk,Organizing committee,James Dundas (organizer); Sandeep Gupta (organizer); JuHwan Kim (organizer); Fuzhou Jou (organizer); Maximilien Breughe (organizer); Trevor N. Mudge (organizer),Organizers,,cbp2016.txt
+5,2016,session,Programme,,,,cbp2016.txt
+5,2016,talk,Discussion of trace selection,Maximilien Breughe,Programme,,cbp2016.txt
+5,2016,paper,TAGE-SC-L Branch Predictors Again,André Seznec,Programme,,cbp2016.txt
+5,2016,paper,Exploring branch predictability limits with the MTAGE+SC predictor,André Seznec,Programme,,cbp2016.txt
+5,2016,paper,Multiperspective Perceptron Predictor,Daniel A. Jiménez,Programme,,cbp2016.txt
+5,2016,paper,Multiperspective Perceptron Predictor with TAGE,Daniel A. Jiménez,Programme,,cbp2016.txt
+5,2016,paper,Dynamically Sizing the TAGE Branch Predictor,Stephen Pruett; Siavash Zangeneh; Ali Fakhrzadehgan; Ben Lin; Yale N. Patt,Programme,,cbp2016.txt
+6,2025,session,Organizers,,,,cbp2025.txt
+6,2025,talk,Organizing committee,Rami Sheikh (organizer); Saransh Jain (organizer),Organizers,,cbp2025.txt
+6,2025,session,Programme,,,,cbp2025.txt
+6,2025,paper,TAGE-SC for CBP2025,André Seznec,Programme,,cbp2025.txt
+6,2025,paper,A Deep Dive Into TAGE-SC-L,Alberto Ros,Programme,,cbp2025.txt
+6,2025,paper,RUNLTS: Register-value-aware predictor Utilizing Nested Large TableS,Toru Koizumi; Toshiki Maekawa; Masanari Mizuno; Maru Kuroki; Tomoaki Tsumura; Ryota Shioya,Programme,,cbp2025.txt
+6,2025,paper,LVCP: A Load Value Correlated Predictor for TAGE-SC-L,Yang Man; Lingrui Gou; Yuhang Liu; Mingyu Chen; Yungang Bao,Programme,,cbp2025.txt
+6,2025,paper,PIP: An Ensemble of Programming-Idiom Predictors,Karl H. Mose; Alexandra W. Chadwick; Marton Erdos; Jiayi Nie; Rika Antonova; Timothy M. Jones; Robert D. Mullins,Programme,,cbp2025.txt
+6,2025,paper,TAGE-SC-L with a Code Structure Correlator,Chester Cai; Aniket Deshmukh; Evan Lai; Ali Mansoorshahi; Mircea Tatulescu; Isaac Nudelman; Yale N. Patt,Programme,,cbp2025.txt
+6,2025,paper,Multiperspective Perceptron Predictor,Daniel A. Jiménez,Programme,,cbp2025.txt
+6,2025,paper,Taming Wild Branches: Overcoming Hard-to-Predict Branches using the Bullseye Predictor,Emet Behrendt; Shing Wai Pun; Prashant J. Nair,Programme,,cbp2025.txt
+6,2025,paper,Branch Prediction via Load Value Prediction: A Case of BALL (Branch-ALU-Load-Load) Predictor,Jun Fan,Programme,,cbp2025.txt

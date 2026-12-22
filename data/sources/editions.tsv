@@ -1,0 +1,8 @@
+# One row per edition of CBP. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2004	1	micro	December 4-8, 2004	Portland, OR, USA	https://jilp.org/cbp/Agenda-and-Results.htm
+2	2006	2	micro	December 9, 2006	Orlando, FL, USA	http://www.microarch.org/micro39/
+3	2011	3	isca	June 4, 2011	San Jose, CA, USA	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+4	2014	4	isca	June 15, 2014	Minneapolis, MN, USA	https://jilp.org/cbp2014/program.html
+5	2016	5	isca	June 18, 2016	Seoul, South Korea	http://www.jilp.org/cbp2016/program.html
+6	2025	6	isca	June 21, 2025	Tokyo, Japan	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/

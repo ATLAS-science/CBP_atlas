@@ -1,0 +1,12 @@
+# CBP 2016 (5th CBP), held with ISCA 2016
+# source: http://www.jilp.org/cbp2016/program.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | James Dundas {James Dundas Dblpdexege} [organizer]; Sandeep Gupta [organizer]; JuHwan Kim [organizer]; Fuzhou Jou [organizer]; Maximilien Breughe {Maximilien Breughe Dblpfaxbbchi} [organizer]; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge} [organizer]
+@session Programme | 
+@talk Discussion of trace selection | Maximilien Breughe {Maximilien Breughe Dblpfaxbbchi}
+TAGE-SC-L Branch Predictors Again | André Seznec {André Seznec Dblpaixgaee}
+Exploring branch predictability limits with the MTAGE+SC predictor | André Seznec {André Seznec Dblpaixgaee}
+Multiperspective Perceptron Predictor | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Multiperspective Perceptron Predictor with TAGE | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+Dynamically Sizing the TAGE Branch Predictor | Stephen Pruett {Stephen Pruett Dblpbhcxecfa}; Siavash Zangeneh {Siavash Zangeneh Dblpcdexigbe}; Ali Fakhrzadehgan {Ali Fakhrzadehgan Dblpbgbxaiaf}; Ben Lin {Ben Lin Dblpfixdici}; Yale N. Patt {Yale N. Patt Dblppxyalenpatt}

@@ -1,0 +1,15 @@
+# CBP 2011 (3rd CBP), held with ISCA 2011
+# source: https://jilp.org/jwac-2/program/JWAC-2-program.htm (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Alaa R. Alameldeen {Alaa R. Alameldeen Dblphhxfaih} [organizer]; Hongliang Gao {Hongliang Gao Dblpbbxgbfi} [organizer]; Chris Wilkerson {Chris Wilkerson Dblpjjxhgj} [organizer]; Trevor N. Mudge {Trevor N. Mudge Dblpmxtrevornmudge} [organizer]
+@session Programme | 
+Perceptron Branch Prediction with Separated Taken/Not-Taken Weight Tables | G. Shi; Mikko H. Lipasti {Mikko H. Lipasti Dblpacxbhdc}
+OH-SNAP: Optimized Hybrid Scaled Neural Analog Predictor | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}
+A 64 Kbytes ISL-TAGE branch predictor | André Seznec {André Seznec Dblpaixgaee}
+Penalty-Sensitive L-TAGE Predictor | Yue Hu {Yue Hu Dblpdexfiaiyg}; David M. Koppelman {David M. Koppelman Dblpedxcihg}; Lu Peng {Lu Peng Dblpbgxgbjjyb}
+Revisiting Local History for Improving Fused Two-Level Branch Predictor | Yasuo Ishii {Yasuo Ishii Dblphixhagc}; Keisuke Kuroyanagi {Keisuke Kuroyanagi Dblpcifxfahe}; Takeo Sawada; Mary Inaba {Mary Inaba Dblpidxbcdh}; Kei Hiraki {Kei Hiraki Dblpaexefcc}
+Exploring Correlation for Indirect Branch Prediction | N. Bhansali; C. Panirwala; Huiyang Zhou {Huiyang Zhou Dblpjbxdbbb}
+A 64-Kbytes ITTAGE indirect branch predictor | André Seznec {André Seznec Dblpaixgaee}
+Bimode Cascading: Adaptive Rehashing for ITTAGE Indirect Branch Predictor | Yasuo Ishii {Yasuo Ishii Dblphixhagc}; Takeo Sawada; Keisuke Kuroyanagi {Keisuke Kuroyanagi Dblpcifxfahe}; Mary Inaba {Mary Inaba Dblpidxbcdh}; Kei Hiraki {Kei Hiraki Dblpaexefcc}
+SNIP: Scaled Neural Indirect Predictor | Daniel A. Jiménez {Daniel A. Jiménez Dblpjgxcbfb}

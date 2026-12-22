@@ -1,0 +1,68 @@
+# One row per programme item of CBP. Read by tools/import_items.py.
+year	kind	title	people	source
+2004	session	Organizers		https://jilp.org/cbp/Agenda-and-Results.htm
+2004	talk	Organizing committee	Jared Stark [organizer]#08/1612;Chris Wilkerson [organizer]#99/769	https://jilp.org/cbp/Agenda-and-Results.htm
+2004	session	Programme		https://jilp.org/cbp/Agenda-and-Results.htm
+2004	talk	Perceptrons for Dummies	Daniel A. Jiménez#96/2151	https://jilp.org/cbp/Agenda-and-Results.htm
+2004	paper	Idealized Piecewise Linear Branch Prediction	Daniel A. Jiménez#96/2151	https://jilp.org/cbp/Agenda-and-Results.htm
+2004	paper	A PPM-like, Tag-based Predictor	Pierre Michaud#84/2225	https://jilp.org/cbp/Agenda-and-Results.htm
+2004	paper	Adaptive Information Processing: An Effective Way to Improve Perceptron Predictors	Hongliang Gao#11/6158;Huiyang Zhou#91/3111	https://jilp.org/cbp/Agenda-and-Results.htm
+2004	paper	A 2bcgskew Predictor Fused by a Redundant History Skewed Perceptron Predictor	Veerle Desmet#32/3901;Hans Vandierendonck#34/1350;Koen De Bosschere#b/KoenraadDeBosschere	https://jilp.org/cbp/Agenda-and-Results.htm
+2004	paper	The O-GEHL Branch Predictor	André Seznec#08/6044	https://jilp.org/cbp/Agenda-and-Results.htm
+2004	paper	The Frankenpredictor	Gabriel H. Loh#03/2782	https://jilp.org/cbp/Agenda-and-Results.htm
+2004	talk	Branch Prediction Caveats and Second-Order Effects	Philip G. Emma#39/1637	https://jilp.org/cbp/Agenda-and-Results.htm
+2006	session	Organizers		http://www.microarch.org/micro39/
+2006	talk	Organizing committee	Daniel A. Jiménez [organizer]#96/2151	http://www.microarch.org/micro39/
+2006	session	Programme		http://www.microarch.org/micro39/
+2006	paper	A 256 Kbits L-TAGE Branch Predictor	André Seznec#08/6044	http://www.microarch.org/micro39/
+2006	paper	Path Traced Perceptron Branch Predictor Using Local History for Weight Selection	Yasuyuki Ninomiya#120/6866;Kôki Abe#	http://www.microarch.org/micro39/
+2006	paper	Fused Two-Level Branch Prediction with Ahead Calculation	Yasuo Ishii#78/7062	http://www.microarch.org/micro39/
+2006	paper	PMPM: Prediction by combining Multiple Partial Matches	Hongliang Gao#11/6158;Huiyang Zhou#91/3111	http://www.microarch.org/micro39/
+2006	paper	Looking for Limits in Branch Prediction with the GTL Predictor	André Seznec#08/6044	http://www.microarch.org/micro39/
+2006	paper	Neuro-PPM Branch Prediction	Ram Srinivasan#01/4418;Eitan Frachtenberg#90/939;Scott Pakin#01/397;Olaf M. Lubeck#47/4430;Jeanine E. Cook#41/4430	http://www.microarch.org/micro39/
+2011	session	Organizers		https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	talk	Organizing committee	Alaa R. Alameldeen [organizer]#77/5087;Hongliang Gao [organizer]#11/6158;Chris Wilkerson [organizer]#99/769;Trevor N. Mudge [organizer]#m/TrevorNMudge	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	session	Programme		https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	Perceptron Branch Prediction with Separated Taken/Not-Taken Weight Tables	G. Shi#;Mikko H. Lipasti#02/1732	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	OH-SNAP: Optimized Hybrid Scaled Neural Analog Predictor	Daniel A. Jiménez#96/2151	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	A 64 Kbytes ISL-TAGE branch predictor	André Seznec#08/6044	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	Penalty-Sensitive L-TAGE Predictor	Yue Hu#34/5808-6;David M. Koppelman#43/2876;Lu Peng#16/6199-1	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	Revisiting Local History for Improving Fused Two-Level Branch Predictor	Yasuo Ishii#78/7062;Keisuke Kuroyanagi#285/5074;Takeo Sawada#;Mary Inaba#83/1237;Kei Hiraki#04/4522	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	Exploring Correlation for Indirect Branch Prediction	N. Bhansali#;C. Panirwala#;Huiyang Zhou#91/3111	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	A 64-Kbytes ITTAGE indirect branch predictor	André Seznec#08/6044	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	Bimode Cascading: Adaptive Rehashing for ITTAGE Indirect Branch Predictor	Yasuo Ishii#78/7062;Takeo Sawada#;Keisuke Kuroyanagi#285/5074;Mary Inaba#83/1237;Kei Hiraki#04/4522	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2011	paper	SNIP: Scaled Neural Indirect Predictor	Daniel A. Jiménez#96/2151	https://jilp.org/jwac-2/program/JWAC-2-program.htm
+2014	session	Organizers		https://jilp.org/cbp2014/program.html
+2014	talk	Organizing committee	Moinuddin K. Qureshi [organizer]#60/6934;Alaa R. Alameldeen [organizer]#77/5087;Aamer Jaleel [organizer]#99/6904;Chris Wilkerson [organizer]#99/769	https://jilp.org/cbp2014/program.html
+2014	session	Programme		https://jilp.org/cbp2014/program.html
+2014	paper	Bias-Free Neural Predictor	Dibakar Gope#123/2646;Mikko H. Lipasti#02/1732	https://jilp.org/cbp2014/program.html
+2014	paper	Strided Sampling Hashed Perceptron Predictor	Daniel A. Jiménez#96/2151	https://jilp.org/cbp2014/program.html
+2014	paper	Wormhole Branch Prediction using Multi-dimensional Histories	Jorge Albericio#00/10861;Joshua San Miguel#157/2774;Natalie D. Enright Jerger#61/5482;Andreas Moshovos#m/AndreasMoshovos	https://jilp.org/cbp2014/program.html
+2014	paper	Temporal Stream Branch Predictor	Yongming Shen#156/6476;Michael Ferdman#46/4377	https://jilp.org/cbp2014/program.html
+2014	paper	H-Pattern: A Hybrid Pattern Based Dynamic Branch Predictor with Performance Based Adaptation	Samir Otiv#222/0455;Kaushik Garikipati#;Milan Patnaik#133/5880;V. Kamakoti#25/3336	https://jilp.org/cbp2014/program.html
+2014	paper	T-BAG: Bootstrap Aggregating the TAGE predictor	Ibrahim Burak Karsli#156/2981;Resit Sendag#85/3649	https://jilp.org/cbp2014/program.html
+2014	paper	Global-Local Combined Branch History: The Alternative Way to Improve TAGE Branch Predictor	Yasuo Ishii#78/7062	https://jilp.org/cbp2014/program.html
+2014	paper	TAGE-SC-L branch predictors	André Seznec#08/6044	https://jilp.org/cbp2014/program.html
+2014	paper	Five poTAGEs and a COLT for an Unrealistic Predictor	Pierre Michaud#84/2225	https://jilp.org/cbp2014/program.html
+2014	paper	Pushing the Branch Predictability Limits with the Multi-poTAGE+SC Predictor	Pierre Michaud#84/2225;André Seznec#08/6044	https://jilp.org/cbp2014/program.html
+2016	session	Organizers		http://www.jilp.org/cbp2016/program.html
+2016	talk	Organizing committee	James Dundas [organizer]#34/464;Sandeep Gupta [organizer]#;JuHwan Kim [organizer]#;Fuzhou Jou [organizer]#;Maximilien Breughe [organizer]#50/11278;Trevor N. Mudge [organizer]#m/TrevorNMudge	http://www.jilp.org/cbp2016/program.html
+2016	session	Programme		http://www.jilp.org/cbp2016/program.html
+2016	talk	Discussion of trace selection	Maximilien Breughe#50/11278	http://www.jilp.org/cbp2016/program.html
+2016	paper	TAGE-SC-L Branch Predictors Again	André Seznec#08/6044	http://www.jilp.org/cbp2016/program.html
+2016	paper	Exploring branch predictability limits with the MTAGE+SC predictor	André Seznec#08/6044	http://www.jilp.org/cbp2016/program.html
+2016	paper	Multiperspective Perceptron Predictor	Daniel A. Jiménez#96/2151	http://www.jilp.org/cbp2016/program.html
+2016	paper	Multiperspective Perceptron Predictor with TAGE	Daniel A. Jiménez#96/2151	http://www.jilp.org/cbp2016/program.html
+2016	paper	Dynamically Sizing the TAGE Branch Predictor	Stephen Pruett#172/4250;Siavash Zangeneh#234/8614;Ali Fakhrzadehgan#161/0805;Ben Lin#58/3828;Yale N. Patt#p/YaleNPatt	http://www.jilp.org/cbp2016/program.html
+2025	session	Organizers		https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	talk	Organizing committee	Rami Sheikh [organizer]#99/9640;Saransh Jain [organizer]#18/7828	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	session	Programme		https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	TAGE-SC for CBP2025	André Seznec#08/6044	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	A Deep Dive Into TAGE-SC-L	Alberto Ros#82/3556	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	RUNLTS: Register-value-aware predictor Utilizing Nested Large TableS	Toru Koizumi#196/1934-1;Toshiki Maekawa#444/2712;Masanari Mizuno#444/2342;Maru Kuroki#444/2651;Tomoaki Tsumura#64/2918;Ryota Shioya#96/4041	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	LVCP: A Load Value Correlated Predictor for TAGE-SC-L	Yang Man#368/7742;Lingrui Gou#332/1604;Yuhang Liu#;Mingyu Chen#62/5558;Yungang Bao#08/6937	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	PIP: An Ensemble of Programming-Idiom Predictors	Karl H. Mose#402/3599;Alexandra W. Chadwick#370/2886;Marton Erdos#238/5530;Jiayi Nie#329/5130;Rika Antonova#179/5503;Timothy M. Jones#62/1131;Robert D. Mullins#31/789	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	TAGE-SC-L with a Code Structure Correlator	Chester Cai#;Aniket Deshmukh#375/1776-2;Evan Lai#314/7903;Ali Mansoorshahi#372/2364;Mircea Tatulescu#;Isaac Nudelman#;Yale N. Patt#p/YaleNPatt	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	Multiperspective Perceptron Predictor	Daniel A. Jiménez#96/2151	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	Taming Wild Branches: Overcoming Hard-to-Predict Branches using the Bullseye Predictor	Emet Behrendt#409/9620;Shing Wai Pun#409/9525;Prashant J. Nair#159/0073	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
+2025	paper	Branch Prediction via Load Value Prediction: A Case of BALL (Branch-ALU-Load-Load) Predictor	Jun Fan#	https://ericrotenberg.wordpress.ncsu.edu/cbp2025-workshop-program/
